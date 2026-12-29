@@ -1,0 +1,80 @@
+# Himanshu Singh — AI/ML & Software Engineer
+
+> Pre-final year B.Tech Computer Science & Engineering (AI & ML) student at Pranveer Singh Institute of Technology, Kanpur (Class of 2028), seeking a Software Engineer Internship. Builds privacy-first computer vision pipelines, fault-tolerant LLM infrastructure, and full-stack software grounded in strong DSA (450+ LeetCode, 300+ CodeChef) and automated CI/CD.
+
+- Location: Kanpur, Uttar Pradesh, India
+- Email: singhhimanshu2901@gmail.com
+- Phone: +91 96967 97250
+- Portfolio: https://singhhimanshu2901.vercel.app/
+
+## Featured Projects
+
+- **OmniSurv-AI: Multimodal Event Intelligence System** (B.Tech Major Project)
+  - Privacy-first CCTV forensic search turning RTSP/MP4 feeds into natural-language searchable video archives on local infrastructure, without facial recognition or cloud dependencies.
+  - Real-time object detection and multi-object tracking pipeline (YOLOv11, ByteTrack, OpenCV, Redis) for persons, cars, and bags, targeting >25 FPS.
+  - Hybrid vector-metadata search using 512-d CLIP embeddings in Qdrant, spatio-temporal metadata in PostgreSQL, and footage in MinIO.
+  - 6-node LangGraph agent with local LLM (Llama-3 / Mistral) parsing queries, stitching trajectories, and returning evidence briefs with video clips.
+  - Async FastAPI & WebSocket APIs with Streamlit dashboard, containerized with Docker Compose for local GPU deployment.
+  - Stack: Python, YOLOv11, ByteTrack, OpenCV, FFmpeg, CLIP, ONNX Runtime, Qdrant, PostgreSQL, MinIO, LangChain, LangGraph, Ollama, FastAPI, Redis, Streamlit, Docker.
+  - Repository: https://github.com/singhhimanshu2901/OmniSurv-AI
+
+- **free-llm-router** (Open-Source Python Library on PyPI v0.3.1 & Docker Package with Zenodo DOI)
+  - Lightweight LLM fallback router for running AI agents reliably on free-tier APIs.
+  - Multi-key rotation and failover across Gemini, Groq, and OpenRouter with 429 rate-limit detection and per-key cooldown tracking.
+  - TTL response caching, JSON context compression, malformed JSON auto-repair, and chaos fault injection.
+  - Automated CI/CD via GitHub Actions for Pytest, PyPI publishing, and Docker builds to GHCR.
+  - Stack: Python, REST APIs, Gemini, Groq, OpenRouter, Docker, GitHub Actions, Pytest.
+  - Repository: https://github.com/singhhimanshu2901/free-llm-router
+
+- **VeriShield: Hybrid Fake Social Media Profile Detector** (Hackathon Project)
+  - Trust and safety system combining classical ML with LLM reasoning to detect fake profiles at lower inference cost.
+  - Two-tier pipeline: LightGBM filters clean profiles and escalates suspicious ones (score >= 0.65) to Gemini 2.5 Flash.
+  - Automated public data ingestion with Playwright and engineered metadata, NLP, and vision features.
+  - Pydantic-validated LLM verdicts, 5-table audit database, prompt-injection isolation, and human-in-the-loop review.
+  - Stack: Python, LightGBM, Gemini API, Playwright, Pydantic, SQLite, PostgreSQL, JavaScript, Vercel.
+  - Repository: https://github.com/singhhimanshu2901/VeriShield
+
+## Tech Stack & Skills
+
+- **Languages:** Java, C++, Python, C, JavaScript, SQL
+- **CS Fundamentals:** Data Structures, Algorithms, OOP, Problem Solving
+- **AI & ML:** Machine Learning, Deep Learning, CNN, NLP, LightGBM
+- **Computer Vision:** OpenCV, YOLO, CLIP, ByteTrack, Object Detection, Object Tracking
+- **LLMs & GenAI:** Large Language Models, LangChain, LangGraph, Ollama, Gemini API
+- **Web Development:** React.js, JavaScript, HTML, CSS, Vite
+- **Backend & Databases:** FastAPI, REST APIs, Firebase, MongoDB, MySQL, PostgreSQL, Redis, Qdrant
+- **Tools & Platforms:** Git, GitHub, Docker, GitHub Actions, Pytest, VS Code, Vercel
+
+## Honours & Achievements
+
+- Finalist, HackWithUttarPradesh 2.0 — Chandigarh University
+- Semi-Finalist, BuildWithBharat 2.0 National-Level Hackathon — NIT Delhi
+- 450+ problems solved on LeetCode and 300+ problems solved on CodeChef
+- 3-Star rating in Problem Solving on HackerRank
+
+## Certifications
+
+- Claude Code in Action — Claude Academy (Anthropic)
+- Supervised Machine Learning: Regression and Classification — Stanford Online (Coursera)
+- Agentic AI — GeeksforGeeks
+- Solutions Architecture Job Simulation (AWS) — Forage
+- GenAI Powered Data Analytics Job Simulation (Tata) — Forage
+- Data Analysis Job Simulation (Deloitte) — Forage
+- Digital Skills: Artificial Intelligence (Accenture) — FutureLearn
+- Programming Fundamentals using Python, HTML5, CSS3, Bootstrap, JavaScript — Infosys Springboard
+
+## Education
+
+- B.Tech in Computer Science & Engineering (AI & ML) — Pranveer Singh Institute of Technology, Kanpur (2024–2028 Expected)
+- Intermediate (12th) — Shivaji Inter College, Kanpur (2023–2024, 85.2%)
+- High School (10th) — Shivaji Inter College, Kanpur (2021–2022, 87.5%)
+
+## Profiles
+
+- GitHub: https://github.com/singhhimanshu2901
+- LinkedIn: https://www.linkedin.com/in/singhhimanshu2901/
+- LeetCode: https://leetcode.com/u/singhhimanshu2901/
+- CodeChef: https://www.codechef.com/users/himanshu2901
+- HackerRank: https://www.hackerrank.com/profile/Himanshu2901
+- GeeksforGeeks: https://www.geeksforgeeks.org/profile/singhhimanshu2901
+- Portfolio Repo: https://github.com/singhhimanshu2901/portfolio
